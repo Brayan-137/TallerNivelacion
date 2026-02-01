@@ -1,13 +1,10 @@
 package co.edu.unisabana.app;
 
-/**
- * Hello world!
- *
- */
-public class App 
-{
-    public static void main( String[] args )
-    {
-        System.out.println( "Hello World!" );
+import co.edu.unisabana.app.modelo.Estudiante;
+
+public class App {
+    public static void main(String[] args) {
+        Estudiante estudiante = new Estudiante("Juan", 21);
+        estudiante.imprimir();
     }
 }
